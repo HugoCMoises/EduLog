@@ -1,9 +1,33 @@
+# Virtual environments
 venv/
+.venv/
+
+# Python cache/build
 __pycache__/
 *.py[cod]
 .python-version
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Environment and secrets
 .env
+.env.*
+!.env.example
 firebase_key.json
+firebase.json
+*.pem
+*.p12
+*.pfx
+*.key
+*serviceAccount*.json
+*credentials*.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
